@@ -1,0 +1,8 @@
+{
+  "name": "Meridian",
+  "description": "Real-time cryptocurrency market trends, portfolio valuation, and instant buy/sell payment execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
